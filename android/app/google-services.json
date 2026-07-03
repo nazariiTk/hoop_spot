@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "226727379158",
+    "project_id": "hoop-spot-dev",
+    "storage_bucket": "hoop-spot-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226727379158:android:efb0c71f15439faef8c977",
+        "android_client_info": {
+          "package_name": "com.example.hoop_spot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr_GvMp36QsFkO4qb1PrFySUzqfGfOr2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

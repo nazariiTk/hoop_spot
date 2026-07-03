@@ -1,16 +1,1 @@
-{
-  "hosting": {
-    "public": "build/web",
-    "ignore": [
-      "firebase.json",
-      "**/.*",
-      "**/node_modules/**"
-    ],
-    "rewrites": [
-      {
-        "source": "**",
-        "destination": "/index.html"
-      }
-    ]
-  }
-}
+{"hosting":{"public":"build/web","ignore":["firebase.json","**/.*","**/node_modules/**"],"rewrites":[{"source":"**","destination":"/index.html"}]},"flutter":{"platforms":{"android":{"default":{"projectId":"hoop-spot-dev","appId":"1:226727379158:android:efb0c71f15439faef8c977","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options_dev.dart":{"projectId":"hoop-spot-dev","configurations":{"android":"1:226727379158:android:efb0c71f15439faef8c977","web":"1:226727379158:web:b0c8dd2a2343c4d6f8c977","windows":"1:226727379158:web:940b4d116df5662ef8c977"}}}}}}

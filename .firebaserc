@@ -1,6 +1,6 @@
 {
   "projects": {
     "default": "hoop-spot-dev",
-    "production": "hoop-spot-prod"
+    "production": "hoop-spot-dev"
   }
 }
